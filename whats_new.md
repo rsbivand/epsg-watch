@@ -1,3 +1,5 @@
+EPSG v13.111 2026-12-11 Change request [2026.235](https://apps.epsg.org/api/v1/Change/2026.235/). NA Minor revision to data for Switzerland. NA
+
 EPSG v13.109 2026-12-09 Change requests [2026.193](https://apps.epsg.org/api/v1/Change/2026.193/), [2026.198](https://apps.epsg.org/api/v1/Change/2026.198/), [2026.203](https://apps.epsg.org/api/v1/Change/2026.203/) and [2026.206](https://apps.epsg.org/api/v1/Change/2026.206/). New data for Norway and Switzerland. Minor revision to data for the UK, Iraq and Iran. NA
 
 EPSG v13.108 2026-11-30 Change request [2026.201](https://apps.epsg.org/api/v1/Change/2026.201/). New data for Venezuela.Data within the registry accessed through the GUI or through the v13.108 MySQL, Oracle or PostgreSQL scripts is correct. In the v13.108 MS Access export file, data omissions from v13.107 have been corrected but some typographic errors remain. NA NA
